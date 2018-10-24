@@ -43,3 +43,18 @@ The puzzle game used in the hands-on session of the workshop requires a combinat
 1. The TwoA asset will track learning rate of students using a non-intrusive assessment based on player's performance metrics (for details see Appendix 1).
 2. The TwoA asset can be used to identify possible learning content gaps in scenarios (for details see Appendix 2).
 3. The TwoA asset will recommend a next scenario most suitable to the current skill level of the player.
+
+# Downloading the library
+## Manual download
+The TwoA component can be downloaded at [Github repository](https://github.com/rageappliedgame/HatAsset).
+1. Open the [Github repository](https://github.com/rageappliedgame/HatAsset).
+2. Click the "_Clone or download_" button in the top-right corner.
+3. Select the option “_Download ZIP_” and download the zip file. The downloaded zip file should be named something like “_HatAsset-1.2.5-noXML.zip_”.
+4. Extract the content of the zip file.
+
+The extracted “_HatAsset-1.2.5-noXML_” folder should contain multiple subfolders explained below:
+* _TwoA_ – contains raw source code for the TwoA asset. The source code is packaged as a Visual Studio project.
+* _TwoA_Portable_ – contains the portable version of TwoA’s Visual Studio project. We will not use it in this tutorial.
+* _binary_ – contains binary version of the TwoA asset compiled as DLL file: “_TwoA.dll_”. The folder also contains another file “_RageAssetManager.dll_”.
+* _TestApp_ – contains a simple dummy project demonstrating the use of the TwoA asset such as instantiation and calls to its API. We will ignore this dummy project in this tutorial and going to create a new one from scratch.
+* _manual_ – contains documentation for the TwoA asset. The “_TwoA-DesignDocument-v1.2.5_” provides a technical description of the API. The “_TwoA-UseCaseDocument-v1.2_” provides descriptions of cases of how the asset can be used in games. Some of these cases will be also discussed in this document.
