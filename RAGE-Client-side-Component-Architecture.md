@@ -12,9 +12,9 @@ The latest version of the RAGE client-side asset architecture (RAGE architecture
 2. Click the "_Clone or download_" button in the top-right corner.
 3. Select the option “_Download ZIP_” and download the zip file. The downloaded zip file should be named something like “_AssetManager-master.zip_”.
 4. Extract the content of the zip file.
-We are mainly interested in the content of the “_RageAssetManager_” subfolder. Its path should resemble: “_\AssetManager-master\RageAssetManager_”. The “_RageAssetManager_” folder contains a raw source code for the RAGE architecture. The source code is packaged as a Visual Studio project and can be easily integrated to another project.
+We are mainly interested in the content of the “_RageAssetManager_” subfolder. Its path should resemble: “_\AssetManager-master\RageAssetManager_”. The “_RageAssetManager_” folder contains a raw source code for the RAGE architecture. The source code is packaged as a Visual Studio project and can be easily integrated into another project.
 
-# Integrating the library to the JCSG_Puzzle game project (Visual Studio)
+# Integrating the library to the JCSG_Puzzle game project
 If you have manually downloaded the library then it needs to be imported to the "_JCSG_Puzzle_" solution. Follow steps below:
 1. A right-mouse click on the “_Solution ‘JCSG_Puzzle’_” in the Solution Explorer to bring a pop-up menu.
 2. In the popup menu, select “_Add -> Existing Project_”.
