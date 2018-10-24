@@ -17,19 +17,23 @@ Each scenario will have a quantitative difficulty rating in the TwoA component. 
 A player will also have a quantitative skill rating in the TwoA component. A higher rating of a player will indicate higher skill. Player's skill rating can be updated after each scenario played by the player. If the player underperforms in a scenario then player's rating will decrease and increase otherwise. Player's skill rating will be estimated based on player's performance metrics. If the option for dynamic ratings for scenarios is enabled then difficulty ratings of a scenario will be recalculated after each playthrough. If the player underperforms in a scenario then scenario's rating will be increased. Scenario's rating will be decreased if the player performs better than expected.
 1. A new player will be assigned a rating close to 0. The TwoA component will automatically re-estimate this skill rating after each scenario played by the player.
 2. Assigning quantitative difficulty ratings to scenarios can be done by one of following ways:
-2.1. Assign initial random ratings (e.g. 0) to scenarios and let the TwoA component to adaptively estimate real difficulty ratings during gameplays with real players.
-2.2. Assign initial random ratings to scenarios and let the TwoA component to adaptively estimate real difficulty ratings during a pre-test experiment with the human participant.
-2.3. Ratings are assigned by an experienced teacher (expert).
+* Assign initial random ratings (e.g. 0) to scenarios and let the TwoA component to adaptively estimate real difficulty ratings during gameplays with real players.
+* Assign initial random ratings to scenarios and let the TwoA component to adaptively estimate real difficulty ratings during a pre-test experiment with the human participant.
+* Ratings are assigned by an experienced teacher (expert).
 3. Setting difficulty ratings for scenarios to be either fixed or dynamic:
-3.1. Once set for scenarios, fixed ratings will not change (will not be re-estimated by the TwoA component). This option is helpful if difficulty ratings of scenarios are well known and not expected to change.
-3.2. If ratings are dynamic then scenario's rating will be re-estimated after playthrough based on player's performance metrics. This option is helpful if scenario’s difficulty is not known clearly. The TwoA component will be able to estimate scenario's true difficulty rating after several playthroughs.
+* Once set for scenarios, fixed ratings will not change (will not be re-estimated by the TwoA component). This option is helpful if difficulty ratings of scenarios are well known and not expected to change.
+* If ratings are dynamic then scenario's rating will be re-estimated after playthrough based on player's performance metrics. This option is helpful if scenario’s difficulty is not known clearly. The TwoA component will be able to estimate scenario's true difficulty rating after several playthroughs.
 
 ## Player's performance metrics
 Performance metrics indicate how well a player performed within a game scenario. The TwoA component can accept one of two following performance metrics:
 * A combination of response time and accuracy
 * Accuracy only
 
-_A combination of response time and accuracy_: Response time is an amount of time a player required to finish the scenario. The value of accuracy is 1 if the player was able to finish a scenario successfully and 0 otherwise. There are can be various ways to measure the accuracy: (1) overall outcome of all activities within a scenario are evaluated as 0 or 1; (2) not being able to finish the game within certain time threshold; (3) making more than a certain number of errors; (4) making more than a certain number of suboptimal decisions; etc.
+_A combination of response time and accuracy_: Response time is an amount of time a player required to finish the scenario. The value of accuracy is 1 if the player was able to finish a scenario successfully and 0 otherwise. There are can be various ways to measure the accuracy: 
+* overall outcome of all activities within a scenario are evaluated as 0 or 1; 
+* not being able to finish the game within certain time threshold; 
+* making more than a certain number of errors; 
+* making more than a certain number of suboptimal decisions; etc.
 _Accuracy only_: Accuracy can be any value between 0 and 1. For example, a value of 1 indicates a complete victory while 0 indicates a complete loss. A value of 0.5 can be used to indicate a draw.
 
 The puzzle game used in the hands-on session of the workshop requires a combination of response time and accuracy.
