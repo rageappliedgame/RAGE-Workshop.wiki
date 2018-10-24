@@ -58,3 +58,22 @@ The extracted “_HatAsset-1.2.5-noXML_” folder should contain multiple subfol
 * _binary_ – contains binary version of the TwoA asset compiled as DLL file: “_TwoA.dll_”. The folder also contains another file “_RageAssetManager.dll_”.
 * _TestApp_ – contains a simple dummy project demonstrating the use of the TwoA asset such as instantiation and calls to its API. We will ignore this dummy project in this tutorial and going to create a new one from scratch.
 * _manual_ – contains documentation for the TwoA asset. The “_TwoA-DesignDocument-v1.2.5_” provides a technical description of the API. The “_TwoA-UseCaseDocument-v1.2_” provides descriptions of cases of how the asset can be used in games. Some of these cases will be also discussed in this document.
+
+# Integrating the library to the JCSG_Puzzle game project
+If you have manually downloaded the library then it needs to be imported to the "_JCSG_Puzzle_" solution. Follow steps below:
+1. A right-mouse click on the “_Solution ‘JCSG_Puzzle’_” in the Solution Explorer to bring a pop-up menu.
+2. In the popup menu, select “_Add -> Existing Project_”.
+3. In the “_Add Existing Project_” dialogue, select following file “_HatAsset-1.2.5-noXML\TwoA\TwoA.csproj_”.
+
+# Referencing to the library within the JCSG_Puzzle game project
+If you have manually downloaded and imported the library then it needs to be referenced within the "JCSG_Puzzle" solution. Follow steps below:
+1. In the _Solution Explorer_, expand the "_JCSG_Puzzle_" project and right-mouse click on the “_References_”.
+2. In the pop-up menu, select “_Add Reference …_”.
+3. In the “_Reference Manager_” dialogue, select “_Projects_” and check the box next to the "_TwoA_" option.
+4. Click the _OK_ button.
+
+# Referencing to the RAGE Client-side architecture within the TwoA project
+1. In the _Solution Explorer_, expand the "_TwoA_" project and right-mouse click on the “_References_”.
+2. In the pop-up menu, select “_Add Reference …_”.
+3. In the “_Reference Manager_” dialogue, select “_Projects_” and check the box next to the "_RageAssetManager_" option.
+4. Click the _OK_ button.
