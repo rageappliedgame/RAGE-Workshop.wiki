@@ -8,14 +8,20 @@ The RAGE Client-side Architecture acts as a light-weight middleware architecture
 # Downloading the library
 ## Manual download
 The latest version of the RAGE client-side asset architecture (RAGE architecture for short) can be downloaded at [RAGE Github repository](https://github.com/rageappliedgame/AssetManager).
-1. Follow the above link to open the Github repository.
+1. Open the [Github repository](https://github.com/rageappliedgame/AssetManager).
 2. Click the "_Clone or download_" button in the top-right corner.
 3. Select the option “_Download ZIP_” and download the zip file. The downloaded zip file should be named something like “_AssetManager-master.zip_”.
 4. Extract the content of the zip file.
 We are mainly interested in the content of the “_RageAssetManager_” subfolder. Its path should resemble: “_\AssetManager-master\RageAssetManager_”. The “_RageAssetManager_” folder contains a raw source code for the RAGE architecture. The source code is packaged as a Visual Studio project and can be easily integrated to another project.
 
-# Integrating the library to the game project (Visual Studio)
+# Integrating the library to the JCSG_Puzzle game project (Visual Studio)
 If you have manually downloaded the library then it needs to be imported to the "_JCSG_Puzzle_" solution. Follow steps below:
 1. A right-mouse click on the “_Solution ‘JCSG_Puzzle’_” in the Solution Explorer to bring a pop-up menu.
 2. In the popup menu, select “_Add -> Existing Project_”.
 3. In the “_Add Existing Project_” dialogue, select following file “_AssetManager-master\RageAssetManager\RageAssetManager.csproj_”.
+
+# Referencing to the library within the JCSG_Puzzle game project
+1. In the _Solution Explorer_, expand the "_JCSG_Puzzle_" project and right-mouse click on the “_References_”.
+2. In the pop-up menu, select “_Add Reference …_”.
+3. In the “_Reference Manager_” dialogue, select “_Projects_” and check the box next to the "_RageAssetManager_" option.
+4. Click the OK button.
