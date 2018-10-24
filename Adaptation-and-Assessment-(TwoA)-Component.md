@@ -1,0 +1,40 @@
+# Introduction
+## Purpose
+The Adaptation and Assessment (TwoA) component provides two main functionalities:
+* assessment of the player’s skill and game difficulty
+* adaptation of the game difficulty to player’s skill
+Both assessment and adaptation are done in real time, automatically, and stealthy without interrupting the gameplay. The assessment of the player’s skill can be used to track the player’s learning progress and for the adaptation of difficulty. The difficulty adaptation is pedagogically beneficial by keeping the player motivated and providing smoother learning experience.
+
+The TwoA component works in a manner similar to matchmaking algorithms such as Elo and TrueSkill. However, instead of matching two human players, the TwoA component tries to match a human player to a game content with difficulty level that matches the player’s skill level. Both player skill and game difficulty are represented with numerical ratings.
+
+## Assumed game structure
+It is assumed that a game consists of one or more individually playable scenarios. Scenarios can be played sequentially without any strict order, and the player can play one scenario at the time. The same scenario can be replayed by the same player one or more times. It is further assumed that scenarios vary in difficulty and demand different levels of skills from the player. Finally, it is assumed that a scenario has a learning content.
+
+## Difficulty rating
+Each scenario will have a quantitative difficulty rating in the TwoA component. A higher rating will indicate higher difficulty that may demand higher skills from a player.
+
+## Skill rating
+A player will also have a quantitative skill rating in the TwoA component. A higher rating of a player will indicate higher skill. Player's skill rating can be updated after each scenario played by the player. If the player underperforms in a scenario then player's rating will decrease and increase otherwise. Player's skill rating will be estimated based on player's performance metrics. If the option for dynamic ratings for scenarios is enabled then difficulty ratings of a scenario will be recalculated after each playthrough. If the player underperforms in a scenario then scenario's rating will be increased. Scenario's rating will be decreased if the player performs better than expected.
+1. A new player will be assigned a rating close to 0. The TwoA component will automatically re-estimate this skill rating after each scenario played by the player.
+2. Assigning quantitative difficulty ratings to scenarios can be done by one of following ways:
+2.1. Assign initial random ratings (e.g. 0) to scenarios and let the TwoA component to adaptively estimate real difficulty ratings during gameplays with real players.
+2.2. Assign initial random ratings to scenarios and let the TwoA component to adaptively estimate real difficulty ratings during a pre-test experiment with the human participant.
+2.3. Ratings are assigned by an experienced teacher (expert).
+3. Setting difficulty ratings for scenarios to be either fixed or dynamic:
+3.1. Once set for scenarios, fixed ratings will not change (will not be re-estimated by the TwoA component). This option is helpful if difficulty ratings of scenarios are well known and not expected to change.
+3.2. If ratings are dynamic then scenario's rating will be re-estimated after playthrough based on player's performance metrics. This option is helpful if scenario’s difficulty is not known clearly. The TwoA component will be able to estimate scenario's true difficulty rating after several playthroughs.
+
+## Player's performance metrics
+Performance metrics indicate how well a player performed within a game scenario. The TwoA component can accept one of two following performance metrics:
+* A combination of response time and accuracy
+* Accuracy only
+
+_A combination of response time and accuracy_: Response time is an amount of time a player required to finish the scenario. The value of accuracy is 1 if the player was able to finish a scenario successfully and 0 otherwise. There are can be various ways to measure the accuracy: (1) overall outcome of all activities within a scenario are evaluated as 0 or 1; (2) not being able to finish the game within certain time threshold; (3) making more than a certain number of errors; (4) making more than a certain number of suboptimal decisions; etc.
+_Accuracy only_: Accuracy can be any value between 0 and 1. For example, a value of 1 indicates a complete victory while 0 indicates a complete loss. A value of 0.5 can be used to indicate a draw.
+
+The puzzle game used in the hands-on session of the workshop requires a combination of response time and accuracy.
+
+## Use cases of TwoA
+1. The TwoA asset will track learning rate of students using a non-intrusive assessment based on player's performance metrics (for details see Appendix 1).
+2. The TwoA asset can be used to identify possible learning content gaps in scenarios (for details see Appendix 2).
+3. The TwoA asset will recommend a next scenario most suitable to the current skill level of the player.
