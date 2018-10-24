@@ -25,4 +25,4 @@ If you have manually downloaded and imported the library then it needs to be ref
 1. In the _Solution Explorer_, expand the "_JCSG_Puzzle_" project and right-mouse click on the “_References_”.
 2. In the pop-up menu, select “_Add Reference …_”.
 3. In the “_Reference Manager_” dialogue, select “_Projects_” and check the box next to the "_RageAssetManager_" option.
-4. Click the OK button.
+4. Click the _OK_ button.
