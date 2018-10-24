@@ -16,9 +16,6 @@ We are mainly interested in the content of the “_RageAssetManager_” subfolde
 
 # Integrating the library to the game project (Visual Studio)
 If you have manually downloaded the library then it needs to be imported to the "_JCSG_Puzzle_" solution. Follow steps below:
-1. Right-mouse click on the “_Solution ‘JCSG_Puzzle’_” in the Solution Explorer to bring a pop-up menu.
+1. A right-mouse click on the “_Solution ‘JCSG_Puzzle’_” in the Solution Explorer to bring a pop-up menu.
 2. In the popup menu, select “_Add -> Existing Project_”.
 3. In the “_Add Existing Project_” dialogue, select following file “_AssetManager-master\RageAssetManager\RageAssetManager.csproj_”.
-
-
-
