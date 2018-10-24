@@ -34,6 +34,7 @@ _A combination of response time and accuracy_: Response time is an amount of tim
 * not being able to finish the game within certain time threshold; 
 * making more than a certain number of errors; 
 * making more than a certain number of suboptimal decisions; etc.
+
 _Accuracy only_: Accuracy can be any value between 0 and 1. For example, a value of 1 indicates a complete victory while 0 indicates a complete loss. A value of 0.5 can be used to indicate a draw.
 
 The puzzle game used in the hands-on session of the workshop requires a combination of response time and accuracy.
