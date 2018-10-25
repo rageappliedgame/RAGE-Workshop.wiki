@@ -17,6 +17,6 @@ With higher difficulty levels, players are more likely to exceed the time limit 
 ![Puzzle game screenshot](http://bcogs.net/RAGEworkshop/gameScreenshots.jpg)
 
 # Difficulty adaptation without the TwoA component
-The game uses a simple heuristic to adapt its difficulty. If the player successfully solves a puzzle using the minimum number of moves then the next puzzle is one level higher otherwise the next puzzle is one level lower.
+The game uses a simple heuristic to adapt its difficulty. If the player successfully solves a puzzle using the minimum number of moves then the next puzzle is one level higher than the current puzzle otherwise the next puzzle is one level lower.
 
 # Difficulty adaptation with the TwoA component
