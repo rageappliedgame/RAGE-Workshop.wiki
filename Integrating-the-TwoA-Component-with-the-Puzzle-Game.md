@@ -13,7 +13,7 @@ Before starting the coding session, make sure you have performed the following s
 
 # Enabling TwoA
 ## Step 1
-In the following code, uncomment the last line `#define STEP1`  
+In the following code, uncomment the last line `#define STEP1` by deleting `//` at the front.  
 `//! Integrate and Setting up TwoA.`  
 `//!  1) In Form_Load (at program startup) we Setup TwoA:`  
 `//!   a) We add a scenario for each puzzle level with a default difficulty of 1.`  
@@ -21,7 +21,7 @@ In the following code, uncomment the last line `#define STEP1`
 `//#define STEP1`  
 
 ## Step 2
-In the following code, uncomment the last line `#define STEP2`  
+In the following code, uncomment the last line `#define STEP2`.  
 `//! Using TwoA.`  
 `//!  1) In order to use TwoA we:`  
 `//!   a) Use TwoA to select a next suitable scenario.`  
@@ -29,7 +29,7 @@ In the following code, uncomment the last line `#define STEP2`
 `//#define STEP2`  
 
 ## Step 3
-In the following code, uncomment the last line `#define STEP3`  
+In the following code, uncomment the last line `#define STEP3`.  
 `//! Visualization in Chart.`  
 `//!  1) To Visualize TwoA's changes to scenario ratings and player skills we visualize them in a bar chart.`  
 `//!   a) Bars represent scenarios,`  
@@ -40,7 +40,7 @@ In the following code, uncomment the last line `#define STEP3`
 `//#define STEP3`  
 
 ## Step 4
-In the following code, uncomment the last line `#define STEP4`  
+In the following code, uncomment the last line `#define STEP4`.  
 `//! Saving TwoA Data after level completion.`  
 `//!  1) Data is stored in Xml Format.`  
 `//!   a) Scenario Data.`  
@@ -49,7 +49,7 @@ In the following code, uncomment the last line `#define STEP4`
 `//#define STEP4`  
 
 ## Step 5
-In the following code, uncomment the last line `#define STEP5`  
+In the following code, uncomment the last line `#define STEP5`.  
 `//! Loading TwoA Data at startup.`  
 `//!  1) Data is loaded from Xml Format (if file is present).`  
 `//!   a) Scenario Data.`  
