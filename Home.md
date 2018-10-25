@@ -37,16 +37,19 @@ TwoA can be used with different games and different players. Games and players a
 We create an instance of TwoA class. This instance provides access to all of TwoA's API.  
 `TwoA twoA = new TwoA(new Bridge());`  
 
-`foreach (String levelID in Levels.Select(p => p.LevelID).Distinct())`
-`{`
-`twoA.AddScenario(new ScenarioNode(adaptID, gameID, levelID)`
-                    {
-                        // starting difficulty rating is 1
-                        Rating = 1.0,
-                        // player is given 10 000 milliseconds to solve the puzzle
-                        TimeLimit = 10 * 1000,
-                    });
-                }
+
+```
+foreach (String levelID in Levels.Select(p => p.LevelID).Distinct())
+{
+    twoA.AddScenario(new ScenarioNode(adaptID, gameID, levelID)
+    {
+        // starting difficulty rating is 1
+        Rating = 1.0,
+        // player is given 10 000 milliseconds to solve the puzzle
+        TimeLimit = 10 * 1000,
+    });
+}
+```
 
 ## Step 2
 In the following code, uncomment the last line `#define STEP2`.  
