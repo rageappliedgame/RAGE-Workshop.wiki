@@ -14,14 +14,15 @@ Before starting the coding session, make sure you have performed the following s
 # Enabling TwoA
 ## Step 1
 In the following code, uncomment the last line `#define STEP1` by deleting `//` at the front.  
-`//! Integrate and Setting up TwoA.`  
-`//!  1) In Form_Load (at program startup) we Setup TwoA:`  
-`//!   a) We add a scenario for each puzzle level with a default difficulty of 1.`  
-`//!   b) We add a single player with a default skill of 1.1.`   
-`//#define STEP1`
+```
+//! Integrate and Setting up TwoA.
+//!  1) In Form_Load (at program startup) we Setup TwoA:
+//!   a) We add a scenario for each puzzle level with a default difficulty of 1.
+//!   b) We add a single player with a default skill of 1.1.
+//#define STEP1
+```
 
 This step enables the following pieces of game code that makes use of TwoA's functionality described below.
-
 
 Define the TwoA's namespace.  
 `using TwoANS;`  
@@ -29,50 +30,65 @@ Define the TwoA's namespace.
 TwoA provides two different modes of assessment and adaptation each with a unique ID. Here, we define what mode we want use.  
 `String adaptID = DifficultyAdapter.Type;`  
 
-
 TwoA can be used with different games and different players. Games and players are identified with unique ID within TwoA.  
 `String gameID = "Puzzle";`  
 `String playerID = "Noob";`  
 
-
-Finally, we create an instance of TwoA class. This instance provides access to all of TwoA's API.  
+We create an instance of TwoA class. This instance provides access to all of TwoA's API.  
 `TwoA twoA = new TwoA(new Bridge());`  
 
-
+`foreach (String levelID in Levels.Select(p => p.LevelID).Distinct())`
+`{`
+`twoA.AddScenario(new ScenarioNode(adaptID, gameID, levelID)`
+                    {
+                        // starting difficulty rating is 1
+                        Rating = 1.0,
+                        // player is given 10 000 milliseconds to solve the puzzle
+                        TimeLimit = 10 * 1000,
+                    });
+                }
 
 ## Step 2
 In the following code, uncomment the last line `#define STEP2`.  
-`//! Using TwoA.`  
-`//!  1) In order to use TwoA we:`  
-`//!   a) Use TwoA to select a next suitable scenario.`  
-`//!   b) After completion of a Puzzle we ask TwoA to update it's scenario ratings and player skills.`  
-`//#define STEP2`  
+```
+//! Using TwoA.
+//!  1) In order to use TwoA we:
+//!   a) Use TwoA to select a next suitable scenario.
+//!   b) After completion of a Puzzle we ask TwoA to update it's scenario ratings and player skills.
+//#define STEP2
+```
 
 ## Step 3
 In the following code, uncomment the last line `#define STEP3`.  
-`//! Visualization in Chart.`  
-`//!  1) To Visualize TwoA's changes to scenario ratings and player skills we visualize them in a bar chart.`  
-`//!   a) Bars represent scenarios,`  
-`//!   b) The horizontal marker is the player's skill.`  
-`//!   c) The vertical marker is the level being (or just) played.`  
-`//!   d) The current scenario bar is red if it became more difficult and green if it became easier.`  
-`//!   e) The Bar's tooltip show the current level info.`  
-`//#define STEP3`  
+```
+//! Visualization in Chart.
+//!  1) To Visualize TwoA's changes to scenario ratings and player skills we visualize them in a bar chart.
+//!   a) Bars represent scenarios,
+//!   b) The horizontal marker is the player's skill.
+//!   c) The vertical marker is the level being (or just) played.
+//!   d) The current scenario bar is red if it became more difficult and green if it became easier.
+//!   e) The Bar's tooltip show the current level info.
+//#define STEP3
+```
 
 ## Step 4
 In the following code, uncomment the last line `#define STEP4`.  
-`//! Saving TwoA Data after level completion.`  
-`//!  1) Data is stored in Xml Format.`  
-`//!   a) Scenario Data.`  
-`//!   b) Player Data.`  
-`//!   c) Historical Data on Game Play.`  
-`//#define STEP4`  
+```
+//! Saving TwoA Data after level completion.
+//!  1) Data is stored in Xml Format.
+//!   a) Scenario Data.
+//!   b) Player Data.
+//!   c) Historical Data on Game Play.
+//#define STEP4
+```
 
 ## Step 5
 In the following code, uncomment the last line `#define STEP5`.  
-`//! Loading TwoA Data at startup.`  
-`//!  1) Data is loaded from Xml Format (if file is present).`  
-`//!   a) Scenario Data.`  
-`//!   b) Player Data.`  
-`//!   c) Historical Data on Game Play.`  
-`//#define STEP5`  
+```
+//! Loading TwoA Data at startup.
+//!  1) Data is loaded from Xml Format (if file is present).
+//!   a) Scenario Data.
+//!   b) Player Data.
+//!   c) Historical Data on Game Play.
+//#define STEP5
+```
