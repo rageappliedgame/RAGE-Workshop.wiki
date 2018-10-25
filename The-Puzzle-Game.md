@@ -22,6 +22,7 @@ The game uses a simple heuristic to adapt its difficulty. If the player successf
 # Difficulty adaptation with the TwoA component
 TwoA can infer the correct order of difficulty levels without knowing anything about the levels.  
 TwoA also allows more personalized and accurate adaption of difficulty to the player than the naive adaptation approach without TwoA.  
+
 After each puzzle, the TwoA component assesses the player's performance and decides the level of the next puzzle.
 
 ## Assessment
