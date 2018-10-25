@@ -38,3 +38,21 @@ In the following code, uncomment the last line `#define STEP3`
 `//!   d) The current scenario bar is red if it became more difficult and green if it became easier.`  
 `//!   e) The Bar's tooltip show the current level info.`  
 `//#define STEP3`  
+
+## Step 4
+In the following code, uncomment the last line `#define STEP4`  
+`//! Saving TwoA Data after level completion.`  
+`//!  1) Data is stored in Xml Format.`  
+`//!   a) Scenario Data.`  
+`//!   b) Player Data.`  
+`//!   c) Historical Data on Game Play.`  
+`//#define STEP4`  
+
+## Step 5
+In the following code, uncomment the last line `#define STEP5`
+`//! Loading TwoA Data at startup.`  
+`//!  1) Data is loaded from Xml Format (if file is present).`  
+`//!   a) Scenario Data.`  
+`//!   b) Player Data.`  
+`//!   c) Historical Data on Game Play.`  
+`//#define STEP5`  
