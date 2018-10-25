@@ -22,7 +22,7 @@ In the following code, uncomment the last line `#define STEP1` by deleting `//` 
 //#define STEP1
 ```
 
-This step enables the following pieces of game code that makes use of TwoA's functionality described below.
+This step enables the following pieces of game code that initializes TwoA and connects it with the game.
 
 Define the TwoA's namespace.  
 `using TwoANS;`  
@@ -58,6 +58,18 @@ twoA.AddPlayer(new PlayerNode(adaptID, gameID, playerID)
     // [SC] player's starting rating is 1.1
     Rating = 1.1,
 });
+```
+
+Finally, the following piece of code is called after each puzzle played by a player. This method call to TwoA is used to update the player's skill rating and the level's difficulty rating. `secs` is a time duration the player spent solving the puzzle. `puzzle1.Moves == puzzle1.MyMoves ? 1 : 0` is 1 if the player was able to solve the puzzle with the minimum number of moves and 0 otherwise.
+
+```
+Double secs = sw.ElapsedMilliseconds;
+
+twoA.UpdateRatings(adaptID, gameID, playerID, puzzle1.PuzzleID,
+                      secs,
+                      puzzle1.Moves == puzzle1.MyMoves ? 1 : 0,
+                      true,
+                      0);
 ```
 
 
