@@ -37,7 +37,7 @@ TwoA can be used with different games and different players. Games and players a
 We create an instance of TwoA class. This instance provides access to all of TwoA's API.  
 `TwoA twoA = new TwoA(new Bridge());`  
 
-Let TwoA know that there are six levels with the level number serving as level id. Each level is assigned the starting difficulty rating of 1.0 and should be solved by a player within 10 000 milliseconds.
+Here we are adding level data to TwoA. Let TwoA know that there are six levels with the level number serving as level id. Each level is assigned the starting difficulty rating of 1.0 and should be solved by a player within 10 000 milliseconds.
 ```
 foreach (String levelID in Levels.Select(p => p.LevelID).Distinct())
 {
@@ -50,6 +50,16 @@ foreach (String levelID in Levels.Select(p => p.LevelID).Distinct())
     });
 }
 ```
+
+Here we are adding player information to TwoA. There is one player with a starting rating of 1.1.
+```
+twoA.AddPlayer(new PlayerNode(adaptID, gameID, playerID)
+{
+    // [SC] player's starting rating is 1.1
+    Rating = 1.1,
+});
+```
+
 
 ## Step 2
 In the following code, uncomment the last line `#define STEP2`.  
