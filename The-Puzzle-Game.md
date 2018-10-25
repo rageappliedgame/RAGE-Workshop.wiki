@@ -1,7 +1,7 @@
 #### Table of content
 [Introduction](#introduction)  
-[Difficulty adaptation without the TwoA component](#withoutTwoA)  
-[Difficulty adaptation with the TwoA component](#withTwoA)  
+[Difficulty adaptation without the TwoA component](#without)  
+[Difficulty adaptation with the TwoA component](#with)  
 --- [Assessment](#assessment)  
 --- [Adaptation](#adaptation)  
 
@@ -23,10 +23,10 @@ With higher difficulty levels, players are more likely to exceed the time limit 
  
 ![Puzzle game screenshot](http://bcogs.net/RAGEworkshop/gameScreenshots.jpg)
 
-# Difficulty adaptation without the TwoA component <a name="withoutTwoA"/>  
+# Difficulty adaptation without the TwoA component <a name="without"/>  
 The game uses a simple heuristic to adapt its difficulty. If the player successfully solves a puzzle using the minimum number of moves then the next puzzle is one level higher than the current puzzle otherwise the next puzzle is one level lower.
 
-# Difficulty adaptation with the TwoA component <a name="withTwoA"/>  
+# Difficulty adaptation with the TwoA component <a name="with"/>  
 TwoA can infer the correct order of difficulty levels without knowing anything about the levels.  
 TwoA also allows more personalized and accurate adaption of difficulty to the player than the naive adaptation approach without TwoA.  
 
