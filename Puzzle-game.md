@@ -27,7 +27,9 @@ Given a puzzle with a level N, the game measures
 * whether the player was able to solve the puzzle within the N moves (0 or 1)
 * the time spent to solve the puzzle (milliseconds)
 
-Given these two measures, TwoA updates player's skill rating and updates the difficulty rating for the level N.
+Given these two measures, TwoA assesses the following: 
+* the skill rating of the player
+* the difficulty rating of the level N
 
 ## Adaptation
 Given the player's skill rating, TwoA selects a difficulty level where the player has a 75% chance of successfully solving the puzzle.
