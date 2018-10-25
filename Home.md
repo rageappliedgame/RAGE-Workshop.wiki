@@ -37,7 +37,7 @@ TwoA can be used with different games and different players. Games and players a
 We create an instance of TwoA class. This instance provides access to all of TwoA's API.  
 `TwoA twoA = new TwoA(new Bridge());`  
 
-
+Let TwoA know that there are six levels with the level number serving as level id. Each level is assigned the starting difficulty rating of 1.0 and should be solved by a player within 10 000 milliseconds.
 ```
 foreach (String levelID in Levels.Select(p => p.LevelID).Distinct())
 {
