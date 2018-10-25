@@ -1,20 +1,16 @@
 #### Table of content
-[Introduction](#introduction)
-* [Purpose](#purpose)
-* [Assumed game structure](#gamestructure)
-* [Difficulty rating](#difficultyrating)
-* [Skill rating](#skillrating)
-* [Player's performance metrics](#performancemetrics)
-* [Use cases of TwoA](#usecases)
-
-[Downloading the library](#download)
-* [Manual download](#manualdownload)
-
-[Integrating the library to the JCSG_Puzzle game project](#integrate)
-
-[Referencing to the library within the JCSG_Puzzle game project](#referencegame)
-
-[Referencing to the RAGE Client-side architecture within the TwoA project](#referencerage)
+[Introduction](#introduction)  
+--- [Purpose](#purpose)  
+--- [Assumed game structure](#gamestructure)  
+--- [Difficulty rating](#difficultyrating)  
+--- [Skill rating](#skillrating)  
+--- [Player's performance metrics](#performancemetrics)  
+--- [Use cases of TwoA](#usecases)  
+[Downloading the library](#download)  
+--- [Manual download](#manualdownload)  
+[Integrating the library to the JCSG_Puzzle game project](#integrate)  
+[Referencing to the library within the JCSG_Puzzle game project](#referencegame)  
+[Referencing to the RAGE Client-side architecture within the TwoA project](#referencerage)  
 
 # Introduction <a name="introduction"/>
 ## Purpose <a name="purpose"/>
