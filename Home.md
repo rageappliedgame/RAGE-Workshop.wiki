@@ -1,34 +1,58 @@
-# RAGE: Making serious games with reusable software components
+#### Table of content
+[Setting up](#settingup)  
 
-## Workshop info
-The workshop is organized as part of the [Joint Conference on Serious Games 2018](http://www.jointconference-on-seriousgames.org/), November 7-8, 2018, Darmstadt, Germany. The conference program is [here](http://www.gamedays2018.de/index.php?id=1044&L=1).
 
-The workshop will be held on the second day of the conference (November 8, 2018) from 10:45AM until 12:30PM.
+# Setting up. <a name="settingup"/>
+Before starting the coding session, make sure you have performed the following steps:
+1. Make sure you have Visual Studio installed and ready to use.
+2. [Familiarize yourself with the Puzzle Game mechanics](https://github.com/rageappliedgame/RAGE-Workshop/wiki/The-Puzzle-Game).
+3. Download the game project.
+4. [Integrate the RAGE client-side component architecture library into the game.](https://github.com/rageappliedgame/RAGE-Workshop/wiki/RAGE-Client-side-Component-Architecture)
+5. [Integrate the TwoA component library into the game.](https://github.com/rageappliedgame/RAGE-Workshop/wiki/Adaptation-and-Assessment-(TwoA)-Component)
+6. Try running the game at its current state (which is without TwoA's functionality) by pressing the Start button ![startbtn](http://bcogs.net/RAGEworkshop/startBtn.jpg).
 
-## Organizers
-The workshop is organized with the support of the [RAGE H2020 flagship project on (serious) game technologies](http://rageproject.eu/). The workshop will be led by:
-* Wim van der Vegt (Wim.vanderVegt@ou.nl), Open University of the Netherlands
-* Enkhbold Nyamsuren (Enkhbold.Nyamsuren@ou.nl), Open University of the Netherlands
-* Wim Westera (Wim.Westera@ou.nl), Open University of the Netherlands
+# Enabling TwoA
+## Step 1
+In the following code, uncomment the last line `#define STEP1` by deleting `//` at the front.  
+`//! Integrate and Setting up TwoA.`  
+`//!  1) In Form_Load (at program startup) we Setup TwoA:`  
+`//!   a) We add a scenario for each puzzle level with a default difficulty of 1.`  
+`//!   b) We add a single player with a default skill of 1.1.`   
+`//#define STEP1`  
 
-## Aim
-The workshop entails a hands-on technical session addressing how to enrich your serious game with RAGE software components. Based on concrete examples discussed and presented in the workshop you will learn and understand how to quickly unpack, install and integrate software components in your game project.
+## Step 2
+In the following code, uncomment the last line `#define STEP2`.  
+`//! Using TwoA.`  
+`//!  1) In order to use TwoA we:`  
+`//!   a) Use TwoA to select a next suitable scenario.`  
+`//!   b) After completion of a Puzzle we ask TwoA to update it's scenario ratings and player skills.`  
+`//#define STEP2`  
 
-## Target participants
-The workshop is primarily targeting developers from game studios as well as researchers, educators and students involved or interested in game development. Given the technical scope of the workshop, participants should have some basic knowledge of software development and/or game engines. 
+## Step 3
+In the following code, uncomment the last line `#define STEP3`.  
+`//! Visualization in Chart.`  
+`//!  1) To Visualize TwoA's changes to scenario ratings and player skills we visualize them in a bar chart.`  
+`//!   a) Bars represent scenarios,`  
+`//!   b) The horizontal marker is the player's skill.`  
+`//!   c) The vertical marker is the level being (or just) played.`  
+`//!   d) The current scenario bar is red if it became more difficult and green if it became easier.`  
+`//!   e) The Bar's tooltip show the current level info.`  
+`//#define STEP3`  
 
-## Preparations
-The workshop will consist of a short introductory presentation and a longer hands-on session involving some coding. For the presentation, you may want to check the [RAGE Portal](https://www.gamecomponents.eu), which is currently exposing up 40 ready-to-use game technology components. If you want to actively participate in the hands-on session then a laptop with Visual Studio is required. 
+## Step 4
+In the following code, uncomment the last line `#define STEP4`.  
+`//! Saving TwoA Data after level completion.`  
+`//!  1) Data is stored in Xml Format.`  
+`//!   a) Scenario Data.`  
+`//!   b) Player Data.`  
+`//!   c) Historical Data on Game Play.`  
+`//#define STEP4`  
 
-## Rationale
-The European Commission has designated (serious) gaming as a top priority for addressing a multitude of societal issues in, e.g., education, training, and health, and in the wider scope of the “digital transformation” of society. Today, however, the serious gaming landscape is still highly fragmented, exposing a lot or reinventing the wheel. Component-based approaches and the reuse of software will support developers at creating better games easier, faster, and more cost-effectively.
-
-## Program
-| Timestamp       | Content                                                              |
-|-----------------|----------------------------------------------------------------------|
-|10:45AM - 10:50AM| Welcome                                                              |
-|10:50AM - 11:00AM| Intro RAGE re-use (client/server-side)                               |
-|11:00AM - 11:10AM| Integrating client-side components                                   |
-|11:10AM - 12:10PM| Hands on session                                                     |
-|12:10PM - 12:20PM| Introduction to the RAGE ecosystem                                   |
-|12:20PM - 12:30PM| Demonstration of the RAGE components and games. Closing remarks.     |
+## Step 5
+In the following code, uncomment the last line `#define STEP5`.  
+`//! Loading TwoA Data at startup.`  
+`//!  1) Data is loaded from Xml Format (if file is present).`  
+`//!   a) Scenario Data.`  
+`//!   b) Player Data.`  
+`//!   c) Historical Data on Game Play.`  
+`//#define STEP5`  
