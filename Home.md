@@ -1,5 +1,3 @@
-# Integrating the TwoA Component with the Puzzle Game
-
 #### Table of content
 [Setting up](#settingup)  
 
@@ -20,7 +18,28 @@ In the following code, uncomment the last line `#define STEP1` by deleting `//` 
 `//!  1) In Form_Load (at program startup) we Setup TwoA:`  
 `//!   a) We add a scenario for each puzzle level with a default difficulty of 1.`  
 `//!   b) We add a single player with a default skill of 1.1.`   
-`//#define STEP1`  
+`//#define STEP1`
+
+This step enables the following pieces of game code that makes use of TwoA's functionality:
+
+***
+Define the TwoA's namespace.  
+`using TwoANS;`
+
+***
+TwoA provides two different modes of assessment and adaptation each with a unique ID. Here, we define what mode we want use.  
+`String adaptID = DifficultyAdapter.Type;`
+
+***
+TwoA can be used with different games and different players. Games and players are identified with unique ID within TwoA.  
+`String gameID = "Puzzle";`  
+`String playerID = "Noob";`
+
+***
+Finally, we create an instance of TwoA class. This instance provides access to all of TwoA's API.  
+`TwoA twoA = new TwoA(new Bridge());`
+
+
 
 ## Step 2
 In the following code, uncomment the last line `#define STEP2`.  
