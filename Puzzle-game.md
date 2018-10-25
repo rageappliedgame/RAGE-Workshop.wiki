@@ -20,3 +20,14 @@ With higher difficulty levels, players are more likely to exceed the time limit 
 The game uses a simple heuristic to adapt its difficulty. If the player successfully solves a puzzle using the minimum number of moves then the next puzzle is one level higher than the current puzzle otherwise the next puzzle is one level lower.
 
 # Difficulty adaptation with the TwoA component
+After each puzzle, the TwoA component assesses the player's performance and decides the level of the next puzzle.
+
+## Assessment
+Given a puzzle with a level N, the game measures 
+* whether the player was able to solve the puzzle within the N moves (0 or 1)
+* the time spent to solve the puzzle (milliseconds)
+
+Given these two measures, TwoA updates player's skill rating and updates the difficulty rating for the level N.
+
+## Adaptation
+Given the player's skill rating, TwoA selects a difficulty level where the player has a 75% chance of successfully solving the puzzle.
