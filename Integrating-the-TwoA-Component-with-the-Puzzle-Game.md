@@ -9,7 +9,7 @@ Before starting the coding session, make sure you have performed the following s
 3. Download the game project.
 4. [Integrate the RAGE client-side component architecture library into the game.](https://github.com/rageappliedgame/RAGE-Workshop/wiki/RAGE-Client-side-Component-Architecture)
 5. [Integrate the TwoA component library into the game.](https://github.com/rageappliedgame/RAGE-Workshop/wiki/Adaptation-and-Assessment-(TwoA)-Component)
-6. Try running the game at its current state, which is without TwoA's functionality.
+6. Try running the game at its current state (which is without TwoA's functionality) by pressing the Start button ![startbtn](http://bcogs.net/RAGEworkshop/startBtn.jpg).
 
 # Enabling TwoA
 ## Step 1
