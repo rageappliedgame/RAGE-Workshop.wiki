@@ -22,15 +22,18 @@ In the following code, uncomment the last line `#define STEP1` by deleting `//` 
 
 This step enables the following pieces of game code that makes use of TwoA's functionality described below.
 
+
 Define the TwoA's namespace.  
 `using TwoANS;`  
 
 TwoA provides two different modes of assessment and adaptation each with a unique ID. Here, we define what mode we want use.  
 `String adaptID = DifficultyAdapter.Type;`  
 
+
 TwoA can be used with different games and different players. Games and players are identified with unique ID within TwoA.  
 `String gameID = "Puzzle";`  
 `String playerID = "Noob";`  
+
 
 Finally, we create an instance of TwoA class. This instance provides access to all of TwoA's API.  
 `TwoA twoA = new TwoA(new Bridge());`  
