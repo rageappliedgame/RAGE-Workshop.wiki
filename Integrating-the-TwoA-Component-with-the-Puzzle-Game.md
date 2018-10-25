@@ -1,7 +1,21 @@
-# Setting up.
+#### Table of content
+[Setting up](#settingup)  
+
+
+# Setting up. <a name="settingup"/>
 Before starting the coding session, make sure you have performed the following steps:
 1. Make sure you have Visual Studio installed and ready to use.
 2. [Familiarize yourself with the Puzzle Game mechanics](https://github.com/rageappliedgame/RAGE-Workshop/wiki/The-Puzzle-Game).
 3. Download the game project.
 4. [Integrate the RAGE client-side component architecture library into the game.](https://github.com/rageappliedgame/RAGE-Workshop/wiki/RAGE-Client-side-Component-Architecture)
 5. [Integrate the TwoA component library into the game.](https://github.com/rageappliedgame/RAGE-Workshop/wiki/Adaptation-and-Assessment-(TwoA)-Component)
+6. Try running the game at its current state, which is without TwoA's functionality.
+
+# Enabling TwoA
+## Step 1
+In the following code, uncomment the last line `#define STEP1`  
+`//! Integrate and Setting up TwoA.  
+//!  1) In Form_Load (at program startup) we Setup TwoA:  
+//!   a) We add a scenario for each puzzle level with a default difficulty of 1.  
+//!   b) We add a single player with a default skill of 1.1.   
+//#define STEP1`  
