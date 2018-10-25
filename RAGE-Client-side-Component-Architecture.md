@@ -1,12 +1,9 @@
 #### Table of content
-[Purpose](#purpose)
-
-[Downloading the library](#download)
-* [Manual download](#manualdownload)
-
-[Integrating the library to the JCSG_Puzzle game project](#integrate)
-
-[Referencing to the library within the JCSG_Puzzle game project](#referencegame)
+[Purpose](#purpose)  
+[Downloading the library](#download)  
+--- [Manual download](#manualdownload)  
+[Integrating the library to the JCSG_Puzzle game project](#integrate)  
+[Referencing to the library within the JCSG_Puzzle game project](#referencegame)  
 
 # Purpose <a name="purpose"/>
 The RAGE Client-side Architecture acts as a light-weight middleware architecture between a game engine and the RAGE-compliant components.
