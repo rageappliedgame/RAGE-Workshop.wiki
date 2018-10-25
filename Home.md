@@ -1,3 +1,5 @@
+# Integrating the TwoA Component with the Puzzle Game
+
 #### Table of content
 [Setting up](#settingup)  
 
