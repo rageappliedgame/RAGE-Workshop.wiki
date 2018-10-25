@@ -4,10 +4,7 @@ The game consists of replayable puzzles of different difficulty levels. In each 
 * rotate the piece by double-clicking on it
 
 Each puzzle should be solved within 10 seconds and with the minimum number of moves. Puzzle's level indicates the minimum number of moves required to solve the puzzle. 
- 
-![Puzzle game screenshot](http://bcogs.net/RAGEworkshop/gameScreenshots.jpg)
 
-# Levels
 * Level 1 requires one swap.
 * Level 2 requires one swap and one rotation.
 * Level 3 requires two swaps and one rotation.
@@ -15,4 +12,11 @@ Each puzzle should be solved within 10 seconds and with the minimum number of mo
 * Level 5 requires two swaps and three rotations.
 * Level 6 requires two swaps and four rotations.
 
-# 
+With higher difficulty levels, players are more likely to exceed the time limit and/or exceed the minimum number moves by making erroneous moves.
+ 
+![Puzzle game screenshot](http://bcogs.net/RAGEworkshop/gameScreenshots.jpg)
+
+# Difficulty adaptation without the TwoA component
+The game uses a simple heuristic to adapt its difficulty. If the player successfully solves a puzzle with the minimum number of moves then the next puzzle is one level higher otherwise the next puzzle is one level lower.
+
+# Difficulty adaptation with the TwoA component
