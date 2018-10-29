@@ -83,6 +83,11 @@ In the following code, uncomment the last line `#define STEP2`.
 //#define STEP2
 ```
 
+This step enables the following line of code:
+`String nextLevelID = twoA.TargetScenarioID(adaptID, gameID, playerID);`
+
+This line of code requests TwoA to recommend the level to be played next. Player ID is passed as a parameter. TwoA retrieves the player's rating and chooses a level with a difficulty rating matching the player's rating.
+
 ## Step 3
 In the following code, uncomment the last line `#define STEP3`.  
 ```
