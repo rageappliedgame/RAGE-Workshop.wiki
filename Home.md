@@ -1,6 +1,6 @@
 #### Table of content
 [Setting up](#settingup)  
-[Enabling TwoA](#enableTwoA)  
+[Enabling TwoA](#enabletwoa)  
 --- [Step 1](#step1)  
 --- [Step 2](#step2)  
 --- [Step 3](#step3)  
@@ -17,7 +17,7 @@ Before starting the coding session, make sure you have performed the following s
 5. [Integrate the TwoA component library into the game.](https://github.com/rageappliedgame/RAGE-Workshop/wiki/Adaptation-and-Assessment-(TwoA)-Component)
 6. Try running the game at its current state (which is without TwoA's functionality) by pressing the Start button ![startbtn](http://bcogs.net/RAGEworkshop/startBtn.jpg).
 
-# Enabling TwoA. <a name="settingup"/>  
+# Enabling TwoA. <a name="enabletwoa"/>  
 ## Step 1 <a name="step1"/>  
 In the following code, uncomment the last line `#define STEP1` by deleting `//` at the front.  
 ```
