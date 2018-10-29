@@ -81,7 +81,7 @@ This step enables the following line of code:
 `String nextLevelID = twoA.TargetScenarioID(adaptID, gameID, playerID);`  
 This line of code requests TwoA to recommend the level to be played next. Player ID is passed as a parameter. TwoA retrieves the player's rating and chooses a level with a difficulty rating matching the player's rating.
 
-Fnally, the following piece of code is called after each puzzle played by a player. This method call to TwoA is used to update the player's skill rating and the level's difficulty rating. `secs` is a time duration the player spent solving the puzzle. `puzzle1.Moves == puzzle1.MyMoves ? 1 : 0` is 1 if the player was able to solve the puzzle with the minimum number of moves and 0 otherwise.
+Finally, the following piece of code is called after each puzzle played by a player. This method call to TwoA is used to update the player's skill rating and the level's difficulty rating. `secs` is a time duration the player spent solving the puzzle. `puzzle1.Moves == puzzle1.MyMoves ? 1 : 0` is 1 if the player was able to solve the puzzle with the minimum number of moves and 0 otherwise.
 
 ```
 Double secs = sw.ElapsedMilliseconds;
