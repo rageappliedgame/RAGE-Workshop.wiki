@@ -115,6 +115,17 @@ In the following code, uncomment the last line `#define STEP4`.
 //#define STEP4
 ```
 
+This step enables storing of TwoA data in an XML data.  
+
+Individual player's data is stored in an instance of TwoA's public class `PlayerNode`. All player data is automatically serialized from this data structure:  
+`XmlSerializer PlayerDataSerializer = new XmlSerializer(typeof(List<PlayerNode>));`  
+
+Similarly, level data is stored in an instance of `ScenarioNode` class, which is also automatically serialized:  
+`XmlSerializer ScenarioDataSerializer = new XmlSerializer(typeof(List<ScenarioNode>));`  
+
+Finally, a record of every gameplay is stored in an instance of `Gameplay` class. It is also stored so that learning analytics can be performed on it:
+`XmlSerializer GamePlayDataSerializer = new XmlSerializer(typeof(List<Gameplay>));`
+
 ## Step 5
 In the following code, uncomment the last line `#define STEP5`.  
 ```
