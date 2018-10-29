@@ -100,6 +100,10 @@ In the following code, uncomment the last line `#define STEP3`.
 //#define STEP3
 ```
 
+This step enables real-time visualization of TwoA ratings in the game UI. This code uses TwoA API for accessing scenario data:  
+`List<ScenarioNode> scenarios = twoA.AllScenarios(adaptID, gameID).OrderBy(p => p.ScenarioID).ToList();`  
+However, TwoA does not provide any visualization functionality, and, therefore, it is implemented in the ingame code.
+
 ## Step 4
 In the following code, uncomment the last line `#define STEP4`.  
 ```
