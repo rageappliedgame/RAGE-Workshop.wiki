@@ -19,7 +19,7 @@ Before starting the coding session, make sure you have performed the following s
 
 
 # Enabling TwoA. <a name="enabletwoa"/>  
-By default, the game does not yet make use of TwoA's functionality. In this hands-on session, you will enable TwoA's functionality in steps by uncommenting the `define` macros below which then enable pieces of code the game uses to interact with TwoA.
+By default, the game does not yet make use of TwoA's functionality. In this hands-on session, you will enable TwoA's functionality in steps by uncommenting the five `define` macros below which then enable pieces of code the game uses to interact with TwoA.
 ```
 //! Integrate and Setting up TwoA.
 //!  1) In Form_Load (at program startup) we Setup TwoA:
