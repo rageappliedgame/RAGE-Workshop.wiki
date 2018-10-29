@@ -1,8 +1,14 @@
 #### Table of content
 [Setting up](#settingup)  
+[Enabling TwoA](#enableTwoA)  
+--- [Step 1](#step1)  
+--- [Step 2](#step2)  
+--- [Step 3](#step3)  
+--- [Step 4](#step4)  
+--- [Step 5](#step5)  
 
 
-# Setting up. <a name="settingup"/>
+# Setting up. <a name="settingup"/>  
 Before starting the coding session, make sure you have performed the following steps:
 1. Make sure you have Visual Studio installed and ready to use.
 2. [Familiarize yourself with the Puzzle Game mechanics](https://github.com/rageappliedgame/RAGE-Workshop/wiki/The-Puzzle-Game).
@@ -11,8 +17,8 @@ Before starting the coding session, make sure you have performed the following s
 5. [Integrate the TwoA component library into the game.](https://github.com/rageappliedgame/RAGE-Workshop/wiki/Adaptation-and-Assessment-(TwoA)-Component)
 6. Try running the game at its current state (which is without TwoA's functionality) by pressing the Start button ![startbtn](http://bcogs.net/RAGEworkshop/startBtn.jpg).
 
-# Enabling TwoA
-## Step 1
+# Enabling TwoA. <a name="settingup"/>  
+## Step 1 <a name="step1"/>  
 In the following code, uncomment the last line `#define STEP1` by deleting `//` at the front.  
 ```
 //! Integrate and Setting up TwoA.
@@ -73,7 +79,7 @@ twoA.UpdateRatings(adaptID, gameID, playerID, puzzle1.PuzzleID,
 ```
 
 
-## Step 2
+## Step 2 <a name="step2"/>  
 In the following code, uncomment the last line `#define STEP2`.  
 ```
 //! Using TwoA.
@@ -87,7 +93,7 @@ This step enables the following line of code:
 `String nextLevelID = twoA.TargetScenarioID(adaptID, gameID, playerID);`  
 This line of code requests TwoA to recommend the level to be played next. Player ID is passed as a parameter. TwoA retrieves the player's rating and chooses a level with a difficulty rating matching the player's rating.
 
-## Step 3
+## Step 3 <a name="step3"/>  
 In the following code, uncomment the last line `#define STEP3`.  
 ```
 //! Visualization in Chart.
@@ -104,7 +110,7 @@ This step enables real-time visualization of TwoA ratings in the game UI. This c
 `List<ScenarioNode> scenarios = twoA.AllScenarios(adaptID, gameID).OrderBy(p => p.ScenarioID).ToList();`  
 However, TwoA does not provide any visualization functionality, and, therefore, it is implemented in the ingame code.
 
-## Step 4
+## Step 4 <a name="step4"/>  
 In the following code, uncomment the last line `#define STEP4`.  
 ```
 //! Saving TwoA Data after level completion.
@@ -123,10 +129,10 @@ Individual player's data is stored in an instance of TwoA's public class `Player
 Similarly, level data is stored in an instance of `ScenarioNode` class, which is also automatically serialized:  
 `XmlSerializer ScenarioDataSerializer = new XmlSerializer(typeof(List<ScenarioNode>));`  
 
-Finally, a record of every gameplay is stored in an instance of `Gameplay` class. It is also stored so that learning analytics can be performed on it:
+Finally, a record of every gameplay is stored in an instance of `Gameplay` class. It is also stored so that learning analytics can be performed on it:  
 `XmlSerializer GamePlayDataSerializer = new XmlSerializer(typeof(List<Gameplay>));`
 
-## Step 5
+## Step 5 <a name="step5"/>  
 In the following code, uncomment the last line `#define STEP5`.  
 ```
 //! Loading TwoA Data at startup.
@@ -136,3 +142,5 @@ In the following code, uncomment the last line `#define STEP5`.
 //!   c) Historical Data on Game Play.
 //#define STEP5
 ```
+
+This step enables automatically loading (deserializing) previously stored TwoA's player, level, and gameplay data.
