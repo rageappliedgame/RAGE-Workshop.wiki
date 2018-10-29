@@ -8,7 +8,7 @@
 --- [Use cases of TwoA](#usecases)  
 [Downloading the library](#download)  
 --- [Manual download](#manualdownload)  
-[Integrating the library to the JCSG_Puzzle game project](#integrate)  
+[Adding the library to the JCSG_Puzzle game project](#integrate)  
 [Referencing to the library within the JCSG_Puzzle game project](#referencegame)  
 [Referencing to the RAGE Client-side architecture within the TwoA project](#referencerage)  
 
@@ -73,7 +73,7 @@ The extracted “_HatAsset-1.2.5-noXML_” folder should contain multiple subfol
 * _TestApp_ – contains a simple dummy project demonstrating the use of the TwoA asset such as instantiation and calls to its API. We will ignore this dummy project in this tutorial and going to create a new one from scratch.
 * _manual_ – contains documentation for the TwoA asset. The “_TwoA-DesignDocument-v1.2.5_” provides a technical description of the API. The “_TwoA-UseCaseDocument-v1.2_” provides descriptions of cases of how the asset can be used in games. Some of these cases will be also discussed in this document.
 
-# Integrating the library to the JCSG_Puzzle game project <a name="integrate"/>
+# Adding the library to the JCSG_Puzzle game project <a name="integrate"/>
 If you have manually downloaded the library then it needs to be imported to the "_JCSG_Puzzle_" solution. Follow steps below:
 1. A right-mouse click on the “_Solution ‘JCSG_Puzzle’_” in the Solution Explorer to bring a pop-up menu.
 2. In the popup menu, select “_Add -> Existing Project_”.
