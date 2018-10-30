@@ -24,7 +24,8 @@ By default, the game does not yet make use of TwoA's functionality. In this hand
 //! Integrate and Setting up TwoA.
 //!  1) In Form_Load (at program startup) we Setup TwoA:
 //!   a) We add a scenario for each puzzle level with a default difficulty of 1.
-//!   b) We add a single player with a default skill of 1.1. 
+//!   b) We add a single player with a default skill of 1.1.
+//!   c) Uncomment the #define STEP1 line in Bridge.cs as well. 
 //#define STEP1
 
 //! Using TwoA.
@@ -47,6 +48,7 @@ By default, the game does not yet make use of TwoA's functionality. In this hand
 //!   a) Scenario Data.
 //!   b) Player Data.
 //!   c) Historical Data on Game Play.
+//!   d) Uncomment the #define STEP4 line in Bridge.cs as well.
 //#define STEP4
 
 //! Loading TwoA Data at startup.
