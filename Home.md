@@ -12,7 +12,7 @@
 Before starting the coding session, make sure you have performed the following steps:
 1. Make sure you have Visual Studio installed and ready to use (Install '.NET desktop development' and choose the 'Visual C#' environment at first startup).
 2. [Familiarize yourself with the Puzzle Game mechanics](https://github.com/rageappliedgame/RAGE-Workshop/wiki/The-Puzzle-Game).
-3. [Download the game project](https://github.com/rageappliedgame/RAGE-Workshop/blob/master/JCSG_Puzzle.zip).
+3. [Download the game project](https://github.com/rageappliedgame/RAGE-Workshop/raw/master/JCSG_Puzzle.zip).
 4. Try running the game at its current state (which is without TwoA's functionality) by pressing the Start button ![startbtn](http://bcogs.net/RAGEworkshop/startBtn.jpg).
 5. [Add the RAGE client-side component architecture library into the game.](https://github.com/rageappliedgame/RAGE-Workshop/wiki/RAGE-Client-side-Component-Architecture)
 6. [Add the TwoA component library into the game.](https://github.com/rageappliedgame/RAGE-Workshop/wiki/Adaptation-and-Assessment-(TwoA)-Component)
