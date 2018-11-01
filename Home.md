@@ -66,6 +66,7 @@ In the following code, uncomment the last line `#define STEP1` by deleting `//` 
 //!  1) In Form_Load (at program startup) we Setup TwoA:
 //!   a) We add a scenario for each puzzle level with a default difficulty of 1.
 //!   b) We add a single player with a default skill of 1.1.
+//!   c) Uncomment the #define STEP1 line in Bridge.cs as well.
 //#define STEP1
 ```
 
@@ -158,6 +159,7 @@ In the following code, uncomment the last line `#define STEP4`.
 //!   a) Scenario Data.
 //!   b) Player Data.
 //!   c) Historical Data on Game Play.
+//!   d) Uncomment the #define STEP4 line in Bridge.cs as well.
 //#define STEP4
 ```
 
