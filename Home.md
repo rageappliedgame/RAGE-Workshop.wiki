@@ -10,7 +10,7 @@
 
 # Setting up. <a name="settingup"/>  
 Before starting the coding session, make sure you have performed the following steps:
-1. Make sure you have Visual Studio installed and ready to use.
+1. Make sure you have Visual Studio installed and ready to use (Install '.NET desktop development' and choose the 'Visual C#' environment at first startup).
 2. [Familiarize yourself with the Puzzle Game mechanics](https://github.com/rageappliedgame/RAGE-Workshop/wiki/The-Puzzle-Game).
 3. Download the game project.
 4. Try running the game at its current state (which is without TwoA's functionality) by pressing the Start button ![startbtn](http://bcogs.net/RAGEworkshop/startBtn.jpg).
