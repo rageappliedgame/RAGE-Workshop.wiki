@@ -4,8 +4,6 @@
 --- [Step 1](#step1)  
 --- [Step 2](#step2)  
 --- [Step 3](#step3)  
---- [Step 4](#step4)  
---- [Step 5](#step5)  
 
 
 # Setting up. <a name="settingup"/>  
@@ -118,12 +116,20 @@ public class Bridge
 ```
 
 ## Step 2 <a name="step2"/>  
-In the following code, uncomment the last line `#define STEP2`.  
+This step lets the game use TwoA's adaptation and assessment functionalities. Also, this step enables visualization of TwoA's ratings in the game UI.  
+In _Form1.cs_, uncomment the last line `#define STEP2`.  
 ```
 //! Using TwoA.
 //!  1) In order to use TwoA we:
 //!   a) Use TwoA to select a next suitable scenario.
-//!   b) After completion of a Puzzle we ask TwoA to update it's scenario ratings and player skills.
+//!   b) After completion of a Puzzle we ask TwoA to update it's scenario ratings and player skills. 
+//! Visualization in Chart.
+//!  1) To Visualize TwoA's changes to scenario ratings and player skills we visualize them in a bar chart.
+//!   a) Bars represent scenarios, 
+//!   b) The horizontal marker is the player's skill.
+//!   c) The vertical marker is the level being (or just) played. 
+//!   d) The current scenario bar is red if it became more difficult and green if it became easier.
+//!   e) The Bar's tooltip show the current level info.
 //#define STEP2
 ```
 
@@ -144,54 +150,138 @@ twoA.UpdateRatings(adaptID, gameID, playerID, puzzle1.PuzzleID,
 ```
 
 ## Step 3 <a name="step3"/>  
-In the following code, uncomment the last line `#define STEP3`.  
-```
-//! Visualization in Chart.
-//!  1) To Visualize TwoA's changes to scenario ratings and player skills we visualize them in a bar chart.
-//!   a) Bars represent scenarios,
-//!   b) The horizontal marker is the player's skill.
-//!   c) The vertical marker is the level being (or just) played.
-//!   d) The current scenario bar is red if it became more difficult and green if it became easier.
-//!   e) The Bar's tooltip show the current level info.
-//#define STEP3
-```
+This step enables the TwoA to store and load player and game data in an XML format via the bridge interface. 
 
-This step enables real-time visualization of TwoA ratings in the game UI. This code uses TwoA API for accessing scenario data:  
-`List<ScenarioNode> scenarios = twoA.AllScenarios(adaptID, gameID).OrderBy(p => p.ScenarioID).ToList();`  
-However, TwoA does not provide any visualization functionality, and, therefore, it is implemented in the ingame code.
-
-## Step 4 <a name="step4"/>  
-In the following code, uncomment the last line `#define STEP4`.  
+In _Form1.cs_, uncomment the last line `#define STEP3`.  
 ```
 //! Saving TwoA Data after level completion.
 //!  1) Data is stored in Xml Format.
 //!   a) Scenario Data.
 //!   b) Player Data.
 //!   c) Historical Data on Game Play.
-//!   d) Uncomment the #define STEP4 line in Bridge.cs as well.
-//#define STEP4
-```
-
-This step enables storing of TwoA data in an XML data.  
-
-Individual player's data is stored in an instance of TwoA's public class `PlayerNode`. All player data is automatically serialized from this data structure:  
-`XmlSerializer PlayerDataSerializer = new XmlSerializer(typeof(List<PlayerNode>));`  
-
-Similarly, level data is stored in an instance of `ScenarioNode` class, which is also automatically serialized:  
-`XmlSerializer ScenarioDataSerializer = new XmlSerializer(typeof(List<ScenarioNode>));`  
-
-Finally, a record of every gameplay is stored in an instance of `Gameplay` class. It is also stored so that learning analytics can be performed on it:  
-`XmlSerializer GamePlayDataSerializer = new XmlSerializer(typeof(List<Gameplay>));`
-
-## Step 5 <a name="step5"/>  
-In the following code, uncomment the last line `#define STEP5`.  
-```
+//!   d) Uncomment the #define STEP3 line in Bridge.cs as well.
 //! Loading TwoA Data at startup.
 //!  1) Data is loaded from Xml Format (if file is present).
 //!   a) Scenario Data.
 //!   b) Player Data.
 //!   c) Historical Data on Game Play.
-//#define STEP5
+//#define STEP3
 ```
 
-This step enables automatically loading (deserializing) previously stored TwoA's player, level, and gameplay data.
+In _Bridge.cs_, uncomment the last line `#define STEP3`.  
+```
+//! Enabled the IDataStorage interface implementation.
+// 
+//#define STEP3
+```
+
+The chunks of code below are enabled in _Form1.cs_.
+
+Level data, such as ratings, is loaded into TwoA from an _AllScenarios.xml_ XML file:
+```
+//! (Re)Load Scenario Data
+//
+twoA.LoadScenarioData();
+```
+
+Player data is also loaded into TwoA from an _AllPlayers.xml_ XML file:
+```
+//! (Re)Load Player Data
+//
+twoA.LoadPlayerData();
+```
+
+Finally, player and level data are saved back to the xml files when the game is being closed:
+```
+twoA.SavePlayerData();
+twoA.SaveScenarioData();
+twoA.SaveGamePlayData();
+```
+
+In _Bridge.cs_, this step enables a set of methods for managing, reading, and writing files.
+```
+#if STEP3
+    #region IDataStorage
+
+        /// <summary>
+        /// Deletes the given fileId.
+        /// </summary>
+        ///
+        /// <param name="fileId"> The file identifier to delete. </param>
+        ///
+        /// <returns>
+        /// true if it succeeds, false if it fails.
+        /// </returns>
+        public bool Delete(string fileId)
+        {
+            if (File.Exists(fileId))
+            {
+                File.Delete(fileId);
+
+                return true;
+            }
+
+            return false;
+        }
+
+        /// <summary>
+        /// Check if exists the file with the given identifier.
+        /// </summary>
+        ///
+        /// <param name="fileId"> The file identifier to delete. </param>
+        ///
+        /// <returns>
+        /// true if it succeeds, false if it fails.
+        /// </returns>
+        public bool Exists(string fileId)
+        {
+            return File.Exists(fileId);
+        }
+
+        /// <summary>
+        /// Gets the files.
+        /// </summary>
+        ///
+        /// <remarks>
+        /// A List&lt;String&gt; gave problems when compiled as PCL and added to a Xamarin Forms project
+        /// containing iOS, Android and WinPhone subprojects.
+        /// </remarks>
+        ///
+        /// <returns>
+        /// An array of filenames.
+        /// </returns>
+        public string[] Files()
+        {
+            throw new System.NotImplementedException();
+        }
+
+        /// <summary>
+        /// Loads the given file.
+        /// </summary>
+        ///
+        /// <param name="fileId"> The file identifier to load. </param>
+        ///
+        /// <returns>
+        /// A String with with the file contents.
+        /// </returns>
+        public string Load(string fileId)
+        {
+            return File.Exists(fileId)
+                ? File.ReadAllText(fileId)
+                : null;
+        }
+
+        /// <summary>
+        /// Saves the given file.
+        /// </summary>
+        ///
+        /// <param name="fileId">   The file identifier to delete. </param>
+        /// <param name="fileData"> Information describing the file. </param>
+        public void Save(string fileId, string fileData)
+        {
+            File.WriteAllText(fileId, fileData);
+        }
+
+    #endregion
+#endif
+```
