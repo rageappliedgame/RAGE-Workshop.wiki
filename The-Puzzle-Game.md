@@ -45,7 +45,7 @@ Given these two measures, TwoA assesses
 ## Adaptation <a name="adaptation"/>  
 Given the player's skill rating, TwoA selects a difficulty level where the player has a 75% chance of successfully solving the puzzle.
 
-## Download and run the game code <a name="download"/>
+# Download and run the game code <a name="download"/>
 1. [Download the game project](https://github.com/rageappliedgame/RAGE-Workshop/raw/master/JCSG_Puzzle.zip).
 2. Unzip the _JCSG_Puzzle.zip_ file to some folder, for example, _JCSG_Puzzle_.
 3. Inside the folder, open the _JCSG_Puzzle.sln_ file with Visual Studio. Click the _OK_ button if you are prompted with the security warning "_You should only open projects from a trustworthy source_".
