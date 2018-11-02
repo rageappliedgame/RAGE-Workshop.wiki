@@ -18,44 +18,8 @@ Before starting the coding session, make sure you have performed the following s
 
 # Enabling TwoA. <a name="enabletwoa"/>  
 By default, the game does not yet make use of TwoA's functionality. In this hands-on session, you will enable TwoA's functionality in steps by uncommenting the five `define` macros below which then enable pieces of code the game uses to interact with TwoA.
-```
-//! Integrate and Setting up TwoA.
-//!  1) In Form_Load (at program startup) we Setup TwoA:
-//!   a) We add a scenario for each puzzle level with a default difficulty of 1.
-//!   b) We add a single player with a default skill of 1.1.
-//!   c) Uncomment the #define STEP1 line in Bridge.cs as well. 
-//#define STEP1
+The `define` macros are located inside the _Form1.cs_ file. To open this file, select _Form.cs_ in the _Solution Explorer_ (tree on the right) and press _F7_ (or right-click on _Form.cs_ to open a pop-up menu and select the _View Code_ option).
 
-//! Using TwoA.
-//!  1) In order to use TwoA we:
-//!   a) Use TwoA to select a next suitable scenario.
-//!   b) After completion of a Puzzle we ask TwoA to update it's scenario ratings and player skills. 
-//#define STEP2
-
-//! Visualization in Chart.
-//!  1) To Visualize TwoA's changes to scenario ratings and player skills we visualize them in a bar chart.
-//!   a) Bars represent scenarios, 
-//!   b) The horizontal marker is the player's skill.
-//!   c) The vertical marker is the level being (or just) played. 
-//!   d) The current scenario bar is red if it became more difficult and green if it became easier.
-//!   e) The Bar's tooltip show the current level info.
-//#define STEP3
-
-//! Saving TwoA Data after level completion.
-//!  1) Data is stored in Xml Format.
-//!   a) Scenario Data.
-//!   b) Player Data.
-//!   c) Historical Data on Game Play.
-//!   d) Uncomment the #define STEP4 line in Bridge.cs as well.
-//#define STEP4
-
-//! Loading TwoA Data at startup.
-//!  1) Data is loaded from Xml Format (if file is present).
-//!   a) Scenario Data.
-//!   b) Player Data.
-//!   c) Historical Data on Game Play.
-//#define STEP5
-```
 
 ## Step 1 <a name="step1"/>  
 In the following code, uncomment the last line `#define STEP1` by deleting `//` at the front.  
