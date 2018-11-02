@@ -22,7 +22,9 @@ The `define` macros are located inside the _Form1.cs_ file. To open this file, s
 
 
 ## Step 1 <a name="step1"/>  
-In the following code, uncomment the last line `#define STEP1` by deleting `//` at the front. This step enables the chunks of game code that initializes TwoA and connects it with the game.
+This step enables the chunks of game code that initializes TwoA and connects it with the game.  
+
+In _Form1.cs_, uncomment the line `#define STEP1` by deleting `//` at the front.
 ```
 //! Integrate and Setting up TwoA.
 //!  1) In Form_Load (at program startup) we Setup TwoA:
@@ -32,7 +34,15 @@ In the following code, uncomment the last line `#define STEP1` by deleting `//` 
 //#define STEP1
 ```
 
-The following chunks of code are enabled.
+In _Bridge.cs_, also uncomment the line `#define STEP1` by deleting `//` at the front.
+```
+//! Enabled the Bridge.
+//! Enabled the ILog interface implementation.
+// 
+//#define STEP1
+```
+
+The following chunks of code are enabled in _Form1.cs_.
 
 Define the TwoA's namespace.  
 `using TwoANS;`  
@@ -68,6 +78,43 @@ twoA.AddPlayer(new PlayerNode(adaptID, gameID, playerID)
     // [SC] player's starting rating is 1.1
     Rating = 1.1,
 });
+```
+
+In _Bridge.cs_, the chunks of code below are enabled.  
+
+The bridge defines the `AssetPackage` namespace to use RAGE architecture's functionality.
+```
+#if STEP1
+    using AssetPackage;
+    using System.Diagnostics;
+```
+
+The Bridge class implements `IBridge` and `ILog` interfaces from the RAGE architecture. The `ILog` interface allows event and error logging for the TwoA component.
+```
+public class Bridge
+#if STEP1
+        : IBridge, ILog
+#endif
+```
+```
+#if STEP1
+    #region ILog
+
+        /// <summary>
+        /// Executes the log operation.
+        /// 
+        /// Implement this in Game Engine Code.
+        /// </summary>
+        ///
+        /// <param name="severity"> The severity. </param>
+        /// <param name="msg">      The message. </param>
+        public void Log(Severity severity, string msg)
+        {
+            Debug.WriteLine($"{severity} - {msg}");
+        }
+
+    #endregion
+#endif
 ```
 
 ## Step 2 <a name="step2"/>  
