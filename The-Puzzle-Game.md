@@ -51,4 +51,5 @@ Given the player's skill rating, TwoA selects a difficulty level where the playe
 3. Inside the folder, open the _JCSG_Puzzle.sln_ file with Visual Studio. Click the _OK_ button if you are prompted with the security warning "_You should only open projects from a trustworthy source_".
 4. Try running the game (which is without TwoA's functionality) by pressing the _Start_ button ![startbtn](http://bcogs.net/RAGEworkshop/startBtn.jpg). The game window should appear.
 5. Press the _Draw_ button to start a new puzzle.
+
 At this state, the game works without the TwoA component. Therefore, the area for the rating graph in UI is empty.
