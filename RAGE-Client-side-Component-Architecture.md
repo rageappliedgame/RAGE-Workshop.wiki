@@ -25,7 +25,7 @@ We are mainly interested in the content of the “_RageAssetManager_” subfolde
 If you have manually downloaded the library then it needs to be imported to the "_JCSG_Puzzle_" solution. Follow steps below:
 1. A right-mouse click on the “_Solution ‘JCSG_Puzzle’_” in the Solution Explorer to bring a pop-up menu.
 2. In the popup menu, select “_Add -> Existing Project_”.
-3. In the “_Add Existing Project_” dialogue, select following file “_AssetManager-master\RageAssetManager\RageAssetManager.csproj_”.
+3. In the “_Add Existing Project_” dialogue, select following file “_AssetManager-master\RageAssetManager\RageAssetManager.csproj_”. Click the _OK_ button if you are prompted with the security warning "_You should only open projects from a trustworthy source_".
 
 # Referencing to the library within the JCSG_Puzzle game project <a name="referencegame"/>
 If you have manually downloaded and imported the library then it needs to be referenced within the "JCSG_Puzzle" solution. Follow steps below:
