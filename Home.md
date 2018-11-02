@@ -191,7 +191,10 @@ Player data is also loaded into TwoA from an _AllPlayers.xml_ XML file:
 twoA.LoadPlayerData();
 ```
 
-Finally, player and level data are saved back to the xml files when the game is being closed:
+Records of puzzles played previously are also loaded:
+`twoA.LoadGamePlayData();`
+
+Finally, player and level data and gameplay records are saved back to the xml files when the game is being closed:
 ```
 twoA.SavePlayerData();
 twoA.SaveScenarioData();
