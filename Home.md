@@ -192,7 +192,9 @@ twoA.LoadPlayerData();
 ```
 
 Records of puzzles played previously are also loaded:
-`twoA.LoadGamePlayData();`
+```
+twoA.LoadGamePlayData();
+```
 
 Finally, player and level data and gameplay records are saved back to the xml files when the game is being closed:
 ```
