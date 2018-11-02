@@ -17,7 +17,7 @@ Before starting the coding session, make sure you have performed the following s
 
 
 # Enabling TwoA. <a name="enabletwoa"/>  
-By default, the game does not yet make use of TwoA's functionality. In this hands-on session, you will enable TwoA's functionality in steps by uncommenting the five `define` macros below which then enable pieces of code the game uses to interact with TwoA.
+By default, the game does not yet make use of TwoA's functionality. In this hands-on session, you will enable TwoA's functionality in steps by uncommenting the five `define` macros below which then enable pieces of code the game uses to interact with TwoA.  
 The `define` macros are located inside the _Form1.cs_ file. To open this file, select _Form.cs_ in the _Solution Explorer_ (tree on the right) and press _F7_ (or right-click on _Form.cs_ to open a pop-up menu and select the _View Code_ option).
 
 
