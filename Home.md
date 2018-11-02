@@ -22,7 +22,7 @@ The `define` macros are located inside the _Form1.cs_ file. To open this file, s
 
 
 ## Step 1 <a name="step1"/>  
-In the following code, uncomment the last line `#define STEP1` by deleting `//` at the front.  
+In the following code, uncomment the last line `#define STEP1` by deleting `//` at the front. This step enables the chunks of game code that initializes TwoA and connects it with the game.
 ```
 //! Integrate and Setting up TwoA.
 //!  1) In Form_Load (at program startup) we Setup TwoA:
@@ -32,7 +32,7 @@ In the following code, uncomment the last line `#define STEP1` by deleting `//` 
 //#define STEP1
 ```
 
-This step enables the following pieces of game code that initializes TwoA and connects it with the game.
+The following chunks of code are enabled.
 
 Define the TwoA's namespace.  
 `using TwoANS;`  
