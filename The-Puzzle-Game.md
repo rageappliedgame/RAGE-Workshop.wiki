@@ -47,7 +47,8 @@ Given the player's skill rating, TwoA selects a difficulty level where the playe
 
 ## Download and run the game code <a name="download"/>
 1. [Download the game project](https://github.com/rageappliedgame/RAGE-Workshop/raw/master/JCSG_Puzzle.zip).
-2. Unzip the 'JCSG_Puzzle.zip' file to some folder, for example, "JCSG_Puzzle".
-3. Inside the folder, open the 'JCSG_Puzzle.sln' file with Visual Studio. Click 'OK' button if you are prompted with the security warning "'You should only open projects from a trustworthy source'".
-4. Try running the game (which is without TwoA's functionality) by pressing the Start button ![startbtn](http://bcogs.net/RAGEworkshop/startBtn.jpg). The game window should appear.
-5. Press the 'Draw' button to start a new puzzle.
+2. Unzip the _JCSG_Puzzle.zip_ file to some folder, for example, _JCSG_Puzzle_.
+3. Inside the folder, open the _JCSG_Puzzle.sln_ file with Visual Studio. Click the _OK_ button if you are prompted with the security warning "_You should only open projects from a trustworthy source_".
+4. Try running the game (which is without TwoA's functionality) by pressing the _Start_ button ![startbtn](http://bcogs.net/RAGEworkshop/startBtn.jpg). The game window should appear.
+5. Press the _Draw_ button to start a new puzzle.
+At this state, the game works without the TwoA component. Therefore, the area for the rating graph in UI is empty.
