@@ -4,6 +4,7 @@
 [Difficulty adaptation with the TwoA component](#with)  
 --- [Assessment](#assessment)  
 --- [Adaptation](#adaptation)  
+[Download and run the game code](#download)
 
 # Introduction <a name="introduction"/>  
 The game consists of replayable puzzles of different difficulty levels. In each puzzle, a player has to form a whole image out of four pieces arranged in a 2x2 grid. The player can move a piece in the following ways:
@@ -43,3 +44,10 @@ Given these two measures, TwoA assesses
 
 ## Adaptation <a name="adaptation"/>  
 Given the player's skill rating, TwoA selects a difficulty level where the player has a 75% chance of successfully solving the puzzle.
+
+## Download and run the game code <a name="download"/>
+1. [Download the game project](https://github.com/rageappliedgame/RAGE-Workshop/raw/master/JCSG_Puzzle.zip).
+2. Unzip the 'JCSG_Puzzle.zip' file to some folder, for example, "JCSG_Puzzle".
+3. Inside the folder, open the 'JCSG_Puzzle.sln' file with Visual Studio. Click 'OK' button if you are prompted with the security warning "'You should only open projects from a trustworthy source'".
+4. Try running the game (which is without TwoA's functionality) by pressing the Start button ![startbtn](http://bcogs.net/RAGEworkshop/startBtn.jpg). The game window should appear.
+5. Press the 'Draw' button to start a new puzzle.
